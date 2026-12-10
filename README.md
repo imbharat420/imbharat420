@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:0284C7,70:0D9488,100:06B6D4&height=190&section=header&text=Bharat%20Singh&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=5%2B%20years%20shipping%20MERN%2C%20Next.js%20%26%20GenAI%20systems.&descAlignY=58&descSize=17" width="100%"/>
+<img src="assets/header.svg" width="100%"/>
 
 <a href="https://github.com/imbharat420">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0EA5E9&center=true&vCenter=true&width=760&lines=17+Claude+Code+skills+stopping+broken+production+deploys;Hybrid+RAG+with+cosine+%2B+lexical+fallback+%26+SSE+citations;Desktop+AI+QA+agent+with+live+browser+%2B+DevTools;107+public+repos+%C2%B7+36+certifications+%C2%B7+Gemini+Agent+Ready" alt="Typing SVG" />
@@ -269,4 +269,4 @@ Profile: **[g.dev/imbharat420](https://g.dev/imbharat420)**
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:0284C7,70:0D9488,100:06B6D4&height=100&section=footer" width="100%"/>
+<img src="assets/footer.svg" width="100%"/>
