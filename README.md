@@ -24,15 +24,13 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
-I'm **Bharat Singh** — a **Full-Stack MERN / Next.js & GenAI Engineer** with **5+ years** of experience building intelligent, scalable, real-time web applications.
+I'm **Bharat Singh** — a **Full-Stack MERN / Next.js & GenAI Engineer** with **5+ years** of experience building scalable, real-time web applications.
 
-- Currently **Programmer at Dotsquares** (Jaipur, Sep 2024–present), shipping production GenAI systems (**RAG, LLM agents, LangChain**).
-- Previously **Software Developer at DevTechnosys** (Jaipur, Jun 2023–Aug 2024), **Software Development Engineer at Haxxa** (Nov 2021–Jun 2023 — MERN, web scraping with Cheerio/Playwright/Puppeteer, WebSocket real-time, LAMP, DevOps/VPS), and **Junior Web Developer at RI WebSoft** (Aug 2020–Mar 2021).
-- I build across **AI-powered apps**, **real-time platforms**, **video streaming**, **collaborative systems**, **payment + CRM/API integrations**, and **scalable backends**.
-- 🎓 **MCA** (Vivekananda Global University, Apr 2024–May 2026) & **BCA** (Indira Gandhi University Meerpur, 2019–2022).
-- 📍 Based in **India** — building in public and sharing what I learn daily.
+Currently **Programmer at Dotsquares** (Jaipur, Sep 2024–present), building production GenAI systems — **RAG, LLM agents, LangChain**.
+
+**MCA**, Vivekananda Global University (2024–2026) · **BCA**, Indira Gandhi University (2019–2022) · Based in **India**.
 
 ---
 
